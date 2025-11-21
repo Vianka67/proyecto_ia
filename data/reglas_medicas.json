@@ -1,0 +1,467 @@
+[
+  {
+    "conditions": ["fiebre", "dolor de cuerpo", "tos", "dolor de garganta"],
+    "conclusion": "Gripe",
+    "recommendation": "Descansar, beber abundantes líquidos y considerar un analgésico. Si los síntomas empeoran, consulte a un médico."
+  },
+  {
+    "conditions": ["estornudos", "congestión nasal", "tos leve"],
+    "conclusion": "Resfrío Común",
+    "recommendation": "Descansar, mantenerse hidratado y usar pañuelos desechables. Los síntomas suelen mejorar en una semana."
+  },
+  {
+    "conditions": ["dolor abdominal", "náuseas", "vómitos", "diarrea"],
+    "conclusion": "Gastroenteritis (Infección Estomacal)",
+    "recommendation": "Seguir una dieta blanda, beber suero oral para evitar la deshidratación y descansar. Consulte a un médico si hay fiebre alta o los síntomas persisten."
+  },
+  {
+    "conditions": ["dolor de cabeza intenso", "sensibilidad a la luz", "náuseas"],
+    "conclusion": "Migraña",
+    "recommendation": "Descansar en una habitación oscura y silenciosa. Aplicar compresas frías en la frente. Si es un problema recurrente, consulte a un neurólogo."
+  },
+  {
+    "conditions": ["estornudos", "picazón en los ojos", "congestión nasal"],
+    "conclusion": "Alergia Estacional",
+    "recommendation": "Evitar la exposición a alérgenos conocidos (polen, polvo). Considerar el uso de antihistamínicos de venta libre. Consulte a un alergólogo si los síntomas son severos."
+  },
+  {
+    "conditions": ["fiebre", "dolor de garganta", "dificultad para tragar"],
+    "conclusion": "Faringitis",
+    "recommendation": "Hacer gárgaras con agua salada tibia, beber líquidos calientes y descansar la voz. Consulte a un médico para descartar una infección bacteriana."
+  },
+  {
+    "conditions": ["tos", "dificultad para respirar", "fiebre"],
+    "conclusion": "Posible Bronquitis",
+    "recommendation": "Es crucial consultar a un médico para obtener un diagnóstico preciso y tratamiento, especialmente por la dificultad para respirar."
+  },
+  {
+    "conditions": ["ardor al orinar", "necesidad frecuente de orinar"],
+    "conclusion": "Posible Cistitis (Infección Urinaria)",
+    "recommendation": "Beber mucha agua para ayudar a limpiar el tracto urinario. Evitar bebidas irritantes como café y alcohol. Es importante consultar a un médico para confirmar y recibir tratamiento."
+  },
+  {
+    "conditions": ["ojo rojo", "picazón en los ojos", "secreción ocular"],
+    "conclusion": "Conjuntivitis",
+    "recommendation": "Lavar las manos con frecuencia y evitar tocarse los ojos. Usar compresas frías para aliviar la irritación. Consulte a un médico, ya que puede ser viral o bacteriana y requerir tratamiento."
+  },
+  {
+    "conditions": ["dolor de espalda baja", "rigidez muscular"],
+    "conclusion": "Lumbalgia",
+    "recommendation": "Aplicar calor o frío en la zona afectada. Realizar estiramientos suaves. Evitar levantar objetos pesados. Si el dolor es intenso o no mejora, consulte a un fisioterapeuta o médico."
+  },
+  {
+    "conditions": ["dolor de cabeza sordo", "presión en la frente"],
+    "conclusion": "Cefalea Tensional",
+    "recommendation": "Descansar, masajear suavemente el cuello y los hombros. Un analgésico de venta libre puede ayudar. Identificar y reducir las fuentes de estrés."
+  },
+  {
+    "conditions": ["sarpullido", "picazón", "enrojecimiento de la piel"],
+    "conclusion": "Dermatitis de Contacto",
+    "recommendation": "Identificar y evitar la sustancia que causó la reacción. Lavar la zona con agua y jabón suave. Aplicar una crema con hidrocortisona puede aliviar la picazón."
+  },
+  {
+    "conditions": ["acidez estomacal", "ardor en el pecho"],
+    "conclusion": "Reflujo Gastroesofágico",
+    "recommendation": "Evitar comidas picantes, grasosas o ácidas. No acostarse inmediatamente después de comer. Antiácidos de venta libre pueden proporcionar alivio temporal."
+  },
+  {
+    "conditions": ["dolor de oído", "sensación de oído tapado"],
+    "conclusion": "Posible Otitis",
+    "recommendation": "No introducir objetos en el oído. Aplicar una compresa tibia puede aliviar el dolor. Es fundamental consultar a un médico para un diagnóstico y tratamiento adecuados."
+  },
+  {
+    "conditions": ["fatiga", "palidez", "mareos"],
+    "conclusion": "Posible Anemia",
+    "recommendation": "Aumentar el consumo de alimentos ricos en hierro como carnes rojas, legumbres y espinacas. Es indispensable una evaluación médica para confirmar la causa y recibir tratamiento."
+  },
+  {
+    "conditions": ["dificultad para dormir", "despertarse durante la noche"],
+    "conclusion": "Insomnio",
+    "recommendation": "Establecer un horario de sueño regular. Evitar la cafeína y pantallas antes de dormir. Crear un ambiente relajante en el dormitorio. Si persiste, consulte a un especialista."
+  },
+  {
+    "conditions": ["nerviosismo", "preocupación excesiva", "inquietud"],
+    "conclusion": "Ansiedad Leve",
+    "recommendation": "Practicar técnicas de relajación como la respiración profunda o la meditación. Realizar actividad física regularmente. Considerar hablar con un terapeuta si los síntomas interfieren con la vida diaria."
+  },
+  {
+    "conditions": ["dolor muscular", "rigidez", "nudo muscular"],
+    "conclusion": "Contractura Muscular",
+    "recommendation": "Aplicar calor local, realizar masajes suaves y estiramientos. Descansar el músculo afectado. Un analgésico o relajante muscular puede ser útil."
+  },
+  {
+    "conditions": ["hinchazón abdominal", "gases", "estreñimiento"],
+    "conclusion": "Estreñimiento",
+    "recommendation": "Aumentar la ingesta de fibra (frutas, verduras, granos integrales) y agua. Realizar ejercicio regularmente. Evitar el sedentarismo."
+  },
+  {
+    "conditions": ["piel roja y dolorosa", "sensibilidad al tacto"],
+    "conclusion": "Quemadura Solar",
+    "recommendation": "Aplicar compresas frías y gel de aloe vera. Beber mucha agua. Evitar la exposición al sol hasta que la piel sane. Usar protector solar en el futuro."
+  },
+  {
+    "conditions": ["tos seca", "picazón de garganta"],
+    "conclusion": "Irritación de Garganta",
+    "recommendation": "Beber líquidos tibios como té con miel. Usar un humidificador. Evitar irritantes como el humo del cigarrillo."
+  },
+  {
+    "conditions": ["dolor en una articulación", "hinchazón", "dificultad de movimiento"],
+    "conclusion": "Posible Esguince o Torcedura",
+    "recommendation": "Aplicar el método RICE: Reposo, Hielo (Ice), Compresión y Elevación. Si el dolor es severo o no puede soportar peso, busque atención médica inmediata."
+  },
+  {
+    "conditions": ["ampollas en los labios", "hormigueo", "picazón"],
+    "conclusion": "Herpes Labial",
+    "recommendation": "Aplicar cremas antivirales de venta libre al primer signo. Evitar tocar las ampollas. Lavarse las manos con frecuencia para no propagar el virus."
+  },
+  {
+    "conditions": ["mal aliento persistente", "encías rojas o hinchadas"],
+    "conclusion": "Posible Gingivitis",
+    "recommendation": "Mejorar la higiene bucal: cepillado dos veces al día, uso de hilo dental y enjuague bucal. Es crucial visitar a un dentista para una limpieza profesional y evaluación."
+  },
+  {
+    "conditions": ["visión borrosa", "ojos secos", "dolor de cabeza"],
+    "conclusion": "Fatiga Visual Digital",
+    "recommendation": "Aplicar la regla 20-20-20: cada 20 minutos, mirar algo a 20 pies (6 metros) de distancia durante 20 segundos. Usar gotas lubricantes. Ajustar el brillo de la pantalla."
+  },
+  {
+    "conditions": ["calambres menstruales", "dolor en el bajo vientre"],
+    "conclusion": "Dismenorrea (Dolor Menstrual)",
+    "recommendation": "Aplicar una almohadilla térmica en el abdomen. Tomar analgésicos como ibuprofeno o naproxeno. Realizar ejercicio ligero puede ayudar."
+  },
+  {
+    "conditions": ["picazón en el cuero cabelludo", "escamas blancas en el cabello"],
+    "conclusion": "Caspa (Dermatitis Seborreica)",
+    "recommendation": "Usar champús anticaspa que contengan ingredientes como ketoconazol, sulfuro de selenio o piritiona de zinc. Alternar diferentes tipos de champú."
+  },
+  {
+    "conditions": ["dolor agudo en el talón", "dolor al dar los primeros pasos"],
+    "conclusion": "Posible Fascitis Plantar",
+    "recommendation": "Realizar estiramientos del pie y la pantorrilla. Usar calzado con buen soporte. Rodar una botella de agua congelada bajo el pie. Consulte a un fisioterapeuta."
+  },
+  {
+    "conditions": ["ronchas rojas", "picazón intensa en la piel"],
+    "conclusion": "Urticaria",
+    "recommendation": "Tomar un antihistamínico de venta libre. Aplicar compresas frías. Identificar y evitar el posible desencadenante (alimento, medicamento, etc.)."
+  },
+  {
+    "conditions": ["espinillas", "puntos negros", "piel grasa"],
+    "conclusion": "Acné",
+    "recommendation": "Mantener la cara limpia, lavándola dos veces al día con un limpiador suave. Usar productos no comedogénicos. Evitar tocarse la cara. Consulte a un dermatólogo si es severo."
+  },
+  {
+    "conditions": ["dolor de muelas", "sensibilidad al frío o calor"],
+    "conclusion": "Posible Caries o Sensibilidad Dental",
+    "recommendation": "Enjuagar con agua salada tibia. Evitar alimentos muy fríos, calientes o dulces. Es indispensable acudir al dentista lo antes posible."
+  },
+  {
+    "conditions": ["pérdida de voz", "ronquera"],
+    "conclusion": "Afonía o Disfonía",
+    "recommendation": "Reposo vocal absoluto (no hablar ni susurrar). Beber muchos líquidos. Evitar irritantes. Si no mejora en unos días, consulte a un médico."
+  },
+  {
+    "conditions": ["zumbido en los oídos", "pitido constante"],
+    "conclusion": "Tinnitus (Acúfenos)",
+    "recommendation": "Evitar la exposición a ruidos fuertes. Reducir el estrés y la ingesta de cafeína. El 'ruido blanco' puede ayudar a enmascarar el zumbido. Consulte a un otorrinolaringólogo."
+  },
+  {
+    "conditions": ["mareo", "sensación de que todo gira", "vértigo"],
+    "conclusion": "Vértigo",
+    "recommendation": "Sentarse o acostarse inmediatamente. Mover la cabeza lentamente. Evitar cambios bruscos de posición. Consulte a un médico para determinar la causa (puede ser del oído interno)."
+  },
+  {
+    "conditions": ["dolor en el cuello", "rigidez", "dificultad para girar la cabeza"],
+    "conclusion": "Tortícolis",
+    "recommendation": "Aplicar calor, realizar estiramientos suaves del cuello y tomar un analgésico. Cuidar la postura al dormir y trabajar."
+  },
+  {
+    "conditions": ["sangrado nasal"],
+    "conclusion": "Epistaxis (Hemorragia Nasal)",
+    "recommendation": "Sentarse e inclinarse ligeramente hacia adelante. Pellizcar la parte blanda de la nariz durante 10-15 minutos. Si el sangrado es abundante o no se detiene, busque ayuda médica."
+  },
+  {
+    "conditions": ["piel seca", "picazón", "piel agrietada"],
+    "conclusion": "Xerosis (Piel Seca)",
+    "recommendation": "Usar cremas hidratantes espesas, especialmente después del baño. Tomar duchas cortas con agua tibia, no caliente. Beber suficiente agua."
+  },
+  {
+    "conditions": ["palpitaciones", "sensación de corazón acelerado"],
+    "conclusion": "Palpitaciones",
+    "recommendation": "Suelen ser inofensivas y causadas por estrés, cafeína o ejercicio. Reducir estos desencadenantes. Si se acompañan de dolor en el pecho, mareos o falta de aire, busque atención médica urgente."
+  },
+  {
+    "conditions": ["sudoración excesiva", "manos o pies sudorosos"],
+    "conclusion": "Hiperhidrosis",
+    "recommendation": "Usar antitranspirantes clínicos. Vestir ropa de fibras naturales como el algodón. Evitar alimentos picantes. Consulte a un dermatólogo para opciones de tratamiento."
+  },
+  {
+    "conditions": ["dolor en las articulaciones de los dedos", "rigidez matutina"],
+    "conclusion": "Posible Artritis",
+    "recommendation": "Realizar ejercicios suaves para mantener la movilidad. Aplicar calor puede aliviar la rigidez. Es fundamental una evaluación médica para un diagnóstico y plan de tratamiento adecuados."
+  },
+  {
+    "conditions": ["boca seca", "sed constante"],
+    "conclusion": "Xerostomía (Boca Seca)",
+    "recommendation": "Beber agua frecuentemente. Masticar chicle sin azúcar o chupar caramelos sin azúcar para estimular la saliva. Evitar el alcohol y el tabaco. Consulte a un médico o dentista."
+  },
+  {
+    "conditions": ["uñas quebradizas", "uñas que se parten con facilidad"],
+    "conclusion": "Fragilidad Ungueal",
+    "recommendation": "Mantener las uñas cortas e hidratadas con cremas. Usar guantes para tareas domésticas. Considerar un suplemento de biotina tras consultar con un médico."
+  },
+  {
+    "conditions": ["pérdida de cabello", "caída del cabello más de lo normal"],
+    "conclusion": "Alopecia",
+    "recommendation": "La causa puede ser variada (estrés, nutrición, genética). Usar champús suaves y evitar tratamientos capilares agresivos. Es recomendable consultar a un dermatólogo."
+  },
+  {
+    "conditions": ["dolor de rodilla", "chasquido al moverla"],
+    "conclusion": "Dolor de Rodilla Inespecífico",
+    "recommendation": "Descansar la articulación. Aplicar hielo para reducir la inflamación. Fortalecer los músculos del muslo (cuádriceps). Si el dolor persiste, consulte a un especialista."
+  },
+  {
+    "conditions": ["tos con flema", "pecho congestionado"],
+    "conclusion": "Tos Productiva",
+    "recommendation": "Beber muchos líquidos para fluidificar el moco. Usar un humidificador o inhalar vapor. Evitar supresores de la tos, ya que es un mecanismo de defensa. Si la flema es verde/amarilla, consulte a un médico."
+  },
+  {
+    "conditions": ["dolor en el hombro", "dificultad para levantar el brazo"],
+    "conclusion": "Posible Tendinitis del Hombro",
+    "recommendation": "Reposo del brazo afectado. Aplicar hielo. Realizar ejercicios de péndulo suaves. Si el dolor es incapacitante, consulte a un médico o fisioterapeuta."
+  },
+  {
+    "conditions": ["hipo persistente"],
+    "conclusion": "Hipo",
+    "recommendation": "Remedios caseros como contener la respiración, beber agua fría o respirar en una bolsa de papel pueden funcionar. Si dura más de 48 horas, consulte a un médico."
+  },
+  {
+    "conditions": ["sensación de ardor en los pies"],
+    "conclusion": "Síndrome de los Pies Ardientes",
+    "recommendation": "Puede estar relacionado con daño nervioso o deficiencias vitamínicas. Remojar los pies en agua fría. Usar calzado cómodo. Es importante una evaluación médica para encontrar la causa."
+  },
+  {
+    "conditions": ["moretones que aparecen con facilidad"],
+    "conclusion": "Fragilidad Capilar",
+    "recommendation": "Puede ser normal o indicar una deficiencia de vitaminas (C o K) o un problema subyacente. Aumentar el consumo de frutas y verduras. Si es excesivo o preocupante, consulte a un médico."
+  },
+  {
+    "conditions": ["bulto rojo y doloroso en el párpado"],
+    "conclusion": "Orzuelo",
+    "recommendation": "Aplicar compresas tibias durante 10-15 minutos, varias veces al día. No intentar exprimirlo. Mantener la zona limpia. Generalmente se resuelve solo."
+  },
+  {
+    "conditions": ["labios agrietados", "labios secos"],
+    "conclusion": "Queilitis (Labios Cortados)",
+    "recommendation": "Aplicar bálsamo labial con regularidad. Beber suficiente agua. Evitar lamerse los labios, ya que empeora la sequedad."
+  },
+  {
+    "conditions": ["dolor en la muñeca", "hormigueo en los dedos"],
+    "conclusion": "Posible Síndrome del Túnel Carpiano",
+    "recommendation": "Tomar descansos frecuentes al usar el teclado. Realizar estiramientos de muñeca. Usar una férula por la noche puede ayudar. Consulte a un médico para diagnóstico y tratamiento."
+  },
+  {
+    "conditions": ["picazón anal"],
+    "conclusion": "Prurito Anal",
+    "recommendation": "Mantener la zona limpia y seca. Usar ropa interior de algodón. Evitar papel higiénico perfumado y jabones agresivos. Si persiste, consulte a un médico para descartar otras causas."
+  },
+  {
+    "conditions": ["mal olor corporal"],
+    "conclusion": "Bromhidrosis",
+    "recommendation": "Ducharse diariamente con un jabón antibacteriano. Usar ropa limpia y de fibras naturales. Aplicar un antitranspirante eficaz. La dieta también puede influir."
+  },
+  {
+    "conditions": ["hinchazón de piernas o tobillos"],
+    "conclusion": "Edema Periférico",
+    "recommendation": "Elevar las piernas por encima del nivel del corazón. Reducir la ingesta de sal. Moverse y evitar estar de pie o sentado por largos períodos. Consulte a un médico, ya que puede indicar un problema circulatorio o renal."
+  },
+  {
+    "conditions": ["sensibilidad a ciertos alimentos", "hinchazón después de comer"],
+    "conclusion": "Intolerancia Alimentaria",
+    "recommendation": "Llevar un diario de alimentos para identificar el posible culpable (lactosa, gluten, etc.). Eliminar el alimento sospechoso de la dieta y observar si los síntomas mejoran. Consulte a un nutricionista."
+  },
+  {
+    "conditions": ["voz ronca", "carraspera constante"],
+    "conclusion": "Disfonía",
+    "recommendation": "Reposo vocal. Hidratarse bien. Evitar gritar o hablar en ambientes ruidosos. Si la ronquera dura más de dos semanas, es importante que la evalúe un otorrinolaringólogo."
+  },
+  {
+    "conditions": ["calambres en las piernas", "espasmos musculares nocturnos"],
+    "conclusion": "Calambres Musculares",
+    "recommendation": "Estirar el músculo afectado. Mantenerse bien hidratado. Puede estar relacionado con deficiencias de minerales como potasio o magnesio. Aumentar el consumo de plátanos y frutos secos."
+  },
+  {
+    "conditions": ["puntos blancos en las amígdalas", "fiebre alta", "dolor de garganta intenso"],
+    "conclusion": "Posible Amigdalitis Bacteriana",
+    "recommendation": "Requiere evaluación médica urgente. Es probable que necesite tratamiento con antibióticos. No se automedique. El reposo y los líquidos son importantes."
+  },
+  {
+    "conditions": ["dolor en el codo", "dolor al agarrar objetos"],
+    "conclusion": "Posible Epicondilitis (Codo de Tenista)",
+    "recommendation": "Reposo y evitar actividades que causen dolor. Aplicar hielo. Usar una banda de contrafuerza en el antebrazo. Consulte a un fisioterapeuta para ejercicios específicos."
+  },
+  {
+    "conditions": ["secreción nasal acuosa", "ojos llorosos", "estornudos en cadena"],
+    "conclusion": "Rinitis Alérgica Aguda",
+    "recommendation": "Tomar un antihistamínico. Lavados nasales con solución salina. Evitar el alérgeno si es conocido. Si es un episodio severo, consulte a un médico."
+  },
+  {
+    "conditions": ["dolor abdominal crónico", "cambios en el hábito intestinal"],
+    "conclusion": "Síndrome del Intestino Irritable (SII)",
+    "recommendation": "Manejar el estrés. Identificar y evitar alimentos desencadenantes (dieta baja en FODMAP). Aumentar la fibra gradualmente. Consulte a un gastroenterólogo."
+  },
+  {
+    "conditions": ["dolor de cabeza detrás de los ojos", "presión facial"],
+    "conclusion": "Posible Sinusitis",
+    "recommendation": "Inhalar vapor. Aplicar compresas calientes en la cara. Usar descongestionantes nasales con moderación. Si hay fiebre o el dolor es severo, consulte a un médico."
+  },
+  {
+    "conditions": ["cansancio extremo", "falta de energía", "somnolencia diurna"],
+    "conclusion": "Fatiga Crónica",
+    "recommendation": "Asegurar un sueño de calidad. Llevar una dieta equilibrada y evitar el azúcar procesado. Realizar ejercicio moderado. Es crucial una evaluación médica para descartar otras enfermedades."
+  },
+  {
+    "conditions": ["pérdida del olfato", "pérdida del gusto"],
+    "conclusion": "Anosmia / Ageusia",
+    "recommendation": "Puede ser un síntoma de infecciones virales (como COVID-19 o gripe), alergias o problemas nasales. Consulte a un médico para una evaluación completa, especialmente si es de aparición súbita."
+  },
+  {
+    "conditions": ["dolor en el pecho al toser o respirar profundo"],
+    "conclusion": "Dolor Pleural",
+    "recommendation": "Cualquier dolor en el pecho requiere atención médica para descartar causas graves. Podría estar relacionado con una inflamación de la pleura (pleuritis) o una costilla fracturada."
+  },
+  {
+    "conditions": ["manchas blancas en la piel", "pérdida de pigmentación"],
+    "conclusion": "Posible Vitíligo",
+    "recommendation": "Proteger la piel afectada del sol con protector solar de alto SPF, ya que es muy sensible a las quemaduras. Consulte a un dermatólogo para confirmar el diagnóstico y discutir opciones de tratamiento."
+  },
+  {
+    "conditions": ["necesidad de orinar por la noche", "nicturia"],
+    "conclusion": "Nicturia",
+    "recommendation": "Reducir la ingesta de líquidos antes de acostarse, especialmente cafeína y alcohol. Elevar las piernas durante el día. Consulte a un médico para descartar problemas de próstata, diabetes o renales."
+  },
+  {
+    "conditions": ["sensación de hormigueo en manos o pies", "parestesia"],
+    "conclusion": "Parestesia",
+    "recommendation": "A menudo es temporal y por mala postura. Si es persistente, puede indicar un problema nervioso o circulatorio. Es importante que un médico investigue la causa."
+  },
+  {
+    "conditions": ["dolor en la cadera", "dificultad para caminar"],
+    "conclusion": "Dolor de Cadera",
+    "recommendation": "Evitar actividades de alto impacto. Descansar y aplicar hielo. Si el dolor es agudo o impide caminar, es necesaria una evaluación médica para descartar fracturas o problemas articulares."
+  },
+  {
+    "conditions": ["piel amarillenta", "ojos amarillentos"],
+    "conclusion": "Ictericia",
+    "recommendation": "Esto es un signo de un problema en el hígado o la vesícula biliar y requiere atención médica inmediata. No intente tratarlo en casa. Acuda a un servicio de urgencias."
+  },
+  {
+    "conditions": ["sudores nocturnos"],
+    "conclusion": "Sudoración Nocturna",
+    "recommendation": "Asegurarse de que el dormitorio esté fresco. Puede estar relacionado con cambios hormonales, ansiedad o ser un efecto secundario de medicamentos. Si es persistente e inexplicable, consulte a un médico."
+  },
+  {
+    "conditions": ["aumento de la sed", "aumento de la micción", "pérdida de peso inexplicable"],
+    "conclusion": "Posibles Síntomas de Diabetes",
+    "recommendation": "Estos son síntomas clásicos que requieren una evaluación médica urgente para medir los niveles de glucosa en sangre. Es fundamental un diagnóstico y tratamiento tempranos."
+  },
+  {
+    "conditions": ["dolor al masticar", "chasquido en la mandíbula"],
+    "conclusion": "Trastorno de la Articulación Temporomandibular (ATM)",
+    "recommendation": "Evitar masticar chicle o alimentos duros. Aplicar calor o frío. Masajear la zona. Consulte a un dentista o especialista en ATM si el dolor persiste."
+  },
+  {
+    "conditions": ["aparición de venas varicosas", "piernas cansadas y pesadas"],
+    "conclusion": "Insuficiencia Venosa",
+    "recommendation": "Usar medias de compresión. Elevar las piernas cuando sea posible. Realizar ejercicio como caminar o nadar. Evitar estar de pie por períodos prolongados."
+  },
+  {
+    "conditions": ["pelo encarnado", "bulto rojo e inflamado"],
+    "conclusion": "Foliculitis / Pelo Encarnado",
+    "recommendation": "Aplicar compresas calientes para ayudar a que el pelo salga. Exfoliar suavemente la zona. Evitar afeitar o depilar la zona hasta que sane. No intentar extraerlo con pinzas."
+  },
+  {
+    "conditions": ["sensación de nudo en la garganta"],
+    "conclusion": "Globo Faríngeo",
+    "recommendation": "A menudo está relacionado con la ansiedad o el reflujo. Beber agua puede ayudar. Practicar técnicas de relajación. Si se acompaña de dificultad para tragar, consulte a un médico."
+  },
+  {
+    "conditions": ["mal olor de pies"],
+    "conclusion": "Bromodosis (Mal olor de pies)",
+    "recommendation": "Lavar los pies a diario y secarlos bien, especialmente entre los dedos. Usar calcetines de algodón y cambiarlos con frecuencia. Alternar el calzado para que se airee."
+  },
+  {
+    "conditions": ["desmayo", "pérdida de conciencia breve"],
+    "conclusion": "Síncope",
+    "recommendation": "Cualquier episodio de desmayo debe ser evaluado por un médico para descartar causas cardíacas o neurológicas graves. Mientras llega la ayuda, acostar a la persona y elevarle las piernas."
+  },
+  {
+    "conditions": ["dolor en el costado", "dolor que irradia a la ingle"],
+    "conclusion": "Posible Cólico Renal",
+    "recommendation": "Es un dolor muy intenso que requiere atención médica urgente. Beber agua puede ayudar si el cálculo es pequeño, pero es fundamental una evaluación para manejar el dolor y el tratamiento."
+  },
+  {
+    "conditions": ["dificultad para concentrarse", "niebla mental"],
+    "conclusion": "Niebla Mental",
+    "recommendation": "Puede ser síntoma de estrés, falta de sueño, mala alimentación o una condición médica. Priorizar el descanso, mejorar la dieta y reducir el estrés. Si persiste, consulte a un médico."
+  },
+  {
+    "conditions": ["escalofríos", "temblores sin fiebre"],
+    "conclusion": "Escalofríos",
+    "recommendation": "Abrigarse y beber algo caliente. Pueden ser una respuesta al frío o el inicio de una infección. Si se acompañan de fiebre u otros síntomas preocupantes, vigilar y consultar al médico si es necesario."
+  },
+  {
+    "conditions": ["sensación de quemazón en la lengua"],
+    "conclusion": "Síndrome de la Boca Ardiente",
+    "recommendation": "Evitar alimentos picantes o ácidos. Beber líquidos fríos. La causa es a menudo difícil de determinar. Consulte a un médico o dentista para descartar otras condiciones."
+  },
+  {
+    "conditions": ["párpado caído", "ptosis"],
+    "conclusion": "Ptosis Palpebral",
+    "recommendation": "Si es de aparición súbita, requiere atención médica inmediata para descartar un problema neurológico. Si es gradual y de larga data, puede ser evaluado por un oftalmólogo."
+  },
+  {
+    "conditions": ["dolor de huesos generalizado"],
+    "conclusion": "Dolor Óseo",
+    "recommendation": "Puede estar relacionado con deficiencia de vitamina D, infecciones o condiciones más serias. No debe ser ignorado. Es necesaria una evaluación médica completa."
+  },
+  {
+    "conditions": ["ampollas en los pies por fricción"],
+    "conclusion": "Ampollas por Fricción",
+    "recommendation": "No reventar la ampolla si es posible. Limpiar la zona y cubrirla con un apósito. Usar calzado adecuado y calcetines que reduzcan la fricción para prevenir."
+  },
+  {
+    "conditions": ["tos perruna", "ruido al inspirar"],
+    "conclusion": "Posible Laringitis o Crup (en niños)",
+    "recommendation": "Respirar aire húmedo (baño con vapor). Beber líquidos fríos. Mantener la calma. Si hay dificultad respiratoria, es una emergencia médica, especialmente en niños."
+  },
+  {
+    "conditions": ["dolor en el pecho que empeora al acostarse"],
+    "conclusion": "Posible Pericarditis o Reflujo Severo",
+    "recommendation": "Cualquier dolor de pecho es una señal de alarma. Busque atención médica de inmediato para un diagnóstico preciso y descartar un ataque cardíaco."
+  },
+  {
+    "conditions": ["sensibilidad extrema al sonido", "hiperacusia"],
+    "conclusion": "Hiperacusia",
+    "recommendation": "Proteger los oídos de ruidos fuertes. Evitar el uso de auriculares a alto volumen. Puede estar asociado a migrañas o ansiedad. Consulte a un otorrinolaringólogo."
+  },
+  {
+    "conditions": ["ver destellos de luz", "moscas volantes en la visión"],
+    "conclusion": "Miodesopsias y Fotopsias",
+    "recommendation": "Si aparecen de forma súbita y abundante, puede ser un signo de desprendimiento de retina. Requiere una evaluación oftalmológica urgente."
+  },
+  {
+    "conditions": ["dolor testicular"],
+    "conclusion": "Dolor Testicular",
+    "recommendation": "Es una emergencia médica. Puede ser por torsión testicular, infección u otra causa grave. Acuda a urgencias de inmediato para una evaluación."
+  },
+  {
+    "conditions": ["sangre en la orina", "hematuria"],
+    "conclusion": "Hematuria",
+    "recommendation": "Siempre debe ser evaluado por un médico. Puede ser por una infección, cálculos renales o problemas más serios. No lo ignore."
+  },
+  {
+    "conditions": ["sangre en las heces"],
+    "conclusion": "Hemorragia Digestiva",
+    "recommendation": "Requiere evaluación médica inmediata. El color (rojo brillante o negro) da pistas sobre el origen. Puede ser desde una hemorroide hasta una úlcera o algo más grave."
+  }
+]

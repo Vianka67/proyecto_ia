@@ -1,0 +1,398 @@
+[
+  {
+    "patient_name": "Ana García",
+    "symptoms": ["fiebre", "tos", "dolor de cuerpo", "dolor de garganta"]
+  },
+  {
+    "patient_name": "Luis Martínez",
+    "symptoms": ["dolor de cabeza intenso", "sensibilidad a la luz", "náuseas"]
+  },
+  {
+    "patient_name": "Sofía Rodríguez",
+    "symptoms": ["estornudos", "congestión nasal", "tos leve"]
+  },
+  {
+    "patient_name": "Carlos Sánchez",
+    "symptoms": ["dolor abdominal", "náuseas", "vómitos", "diarrea"]
+  },
+  {
+    "patient_name": "Laura Gómez",
+    "symptoms": ["dolor de espalda baja", "rigidez muscular"]
+  },
+  {
+    "patient_name": "David Fernández",
+    "symptoms": ["ardor al orinar", "necesidad frecuente de orinar", "dolor en el bajo vientre"]
+  },
+  {
+    "patient_name": "Elena Jiménez",
+    "symptoms": ["dificultad para respirar", "tos", "fiebre"]
+  },
+  {
+    "patient_name": "Javier Ruiz",
+    "symptoms": ["ojo rojo", "picazón en los ojos", "secreción ocular"]
+  },
+  {
+    "patient_name": "Isabel Navarro",
+    "symptoms": ["dolor de cabeza sordo", "presión en la frente", "dolor en el cuello"]
+  },
+  {
+    "patient_name": "Miguel Díaz",
+    "symptoms": ["sarpullido", "picazón", "enrojecimiento de la piel"]
+  },
+  {
+    "patient_name": "Carmen Castillo",
+    "symptoms": ["acidez estomacal", "ardor en el pecho"]
+  },
+  {
+    "patient_name": "Francisco Mora",
+    "symptoms": ["dolor de oído", "sensación de oído tapado", "fiebre"]
+  },
+  {
+    "patient_name": "Raquel Alonso",
+    "symptoms": ["fatiga", "palidez", "mareos"]
+  },
+  {
+    "patient_name": "Pedro Ortega",
+    "symptoms": ["dificultad para dormir", "despertarse durante la noche", "ansiedad leve"]
+  },
+  {
+    "patient_name": "Marta Soler",
+    "symptoms": ["nerviosismo", "preocupación excesiva", "inquietud", "palpitaciones"]
+  },
+  {
+    "patient_name": "Sergio Vidal",
+    "symptoms": ["dolor muscular", "rigidez", "nudo muscular"]
+  },
+  {
+    "patient_name": "Andrea Gil",
+    "symptoms": ["hinchazón abdominal", "gases", "estreñimiento"]
+  },
+  {
+    "patient_name": "Marcos Ibáñez",
+    "symptoms": ["piel roja y dolorosa", "sensibilidad al tacto", "ampollas"]
+  },
+  {
+    "patient_name": "Lucía Pascual",
+    "symptoms": ["tos seca", "picazón de garganta", "ronquera"]
+  },
+  {
+    "patient_name": "Daniel Vega",
+    "symptoms": ["dolor en una articulación", "hinchazón", "dificultad de movimiento"]
+  },
+  {
+    "patient_name": "Paula Ramos",
+    "symptoms": ["ampollas en los labios", "hormigueo", "picazón"]
+  },
+  {
+    "patient_name": "Adrián Soto",
+    "symptoms": ["mal aliento persistente", "encías rojas o hinchadas"]
+  },
+  {
+    "patient_name": "Cristina Herrero",
+    "symptoms": ["visión borrosa", "ojos secos", "dolor de cabeza"]
+  },
+  {
+    "patient_name": "Alejandro Reyes",
+    "symptoms": ["calambres menstruales", "dolor en el bajo vientre"]
+  },
+  {
+    "patient_name": "Natalia Blasco",
+    "symptoms": ["picazón en el cuero cabelludo", "escamas blancas en el cabello"]
+  },
+  {
+    "patient_name": "Jorge Crespo",
+    "symptoms": ["dolor agudo en el talón", "dolor al dar los primeros pasos"]
+  },
+  {
+    "patient_name": "Silvia Gallego",
+    "symptoms": ["ronchas rojas", "picazón intensa en la piel"]
+  },
+  {
+    "patient_name": "Iván Domínguez",
+    "symptoms": ["espinillas", "puntos negros", "piel grasa"]
+  },
+  {
+    "patient_name": "Sara Moya",
+    "symptoms": ["dolor de muelas", "sensibilidad al frío o calor"]
+  },
+  {
+    "patient_name": "Óscar Santos",
+    "symptoms": ["pérdida de voz", "ronquera", "dolor de garganta"]
+  },
+  {
+    "patient_name": "Alba Peña",
+    "symptoms": ["zumbido en los oídos", "pitido constante"]
+  },
+  {
+    "patient_name": "Rubén Serra",
+    "symptoms": ["mareo", "sensación de que todo gira", "vértigo"]
+  },
+  {
+    "patient_name": "Lorena Campos",
+    "symptoms": ["dolor en el cuello", "rigidez", "dificultad para girar la cabeza"]
+  },
+  {
+    "patient_name": "Víctor Núñez",
+    "symptoms": ["sangrado nasal"]
+  },
+  {
+    "patient_name": "Rocío Cabrera",
+    "symptoms": ["piel seca", "picazón", "piel agrietada"]
+  },
+  {
+    "patient_name": "Felipe Ríos",
+    "symptoms": ["palpitaciones", "sensación de corazón acelerado", "ansiedad leve"]
+  },
+  {
+    "patient_name": "Beatriz Ponce",
+    "symptoms": ["sudoración excesiva", "manos o pies sudorosos"]
+  },
+  {
+    "patient_name": "Guillermo Bravo",
+    "symptoms": ["dolor en las articulaciones de los dedos", "rigidez matutina"]
+  },
+  {
+    "patient_name": "Verónica Suárez",
+    "symptoms": ["boca seca", "sed constante"]
+  },
+  {
+    "patient_name": "Héctor Gallardo",
+    "symptoms": ["uñas quebradizas", "uñas que se parten con facilidad"]
+  },
+  {
+    "patient_name": "Noelia Merino",
+    "symptoms": ["pérdida de cabello", "caída del cabello más de lo normal"]
+  },
+  {
+    "patient_name": "Emilio Parra",
+    "symptoms": ["dolor de rodilla", "chasquido al moverla"]
+  },
+  {
+    "patient_name": "Esther Sanz",
+    "symptoms": ["tos con flema", "pecho congestionado", "fiebre"]
+  },
+  {
+    "patient_name": "Ricardo Velasco",
+    "symptoms": ["dolor en el hombro", "dificultad para levantar el brazo"]
+  },
+  {
+    "patient_name": "Irene Montero",
+    "symptoms": ["hipo persistente"]
+  },
+  {
+    "patient_name": "Aitor Esteban",
+    "symptoms": ["sensación de ardor en los pies", "hormigueo"]
+  },
+  {
+    "patient_name": "Pilar Garrido",
+    "symptoms": ["moretones que aparecen con facilidad"]
+  },
+  {
+    "patient_name": "Samuel Sáez",
+    "symptoms": ["bulto rojo y doloroso en el párpado"]
+  },
+  {
+    "patient_name": "Tania Ferrer",
+    "symptoms": ["labios agrietados", "labios secos"]
+  },
+  {
+    "patient_name": "Diego Acosta",
+    "symptoms": ["dolor en la muñeca", "hormigueo en los dedos"]
+  },
+  {
+    "patient_name": "Lidia Heredia",
+    "symptoms": ["picazón anal"]
+  },
+  {
+    "patient_name": "César Pineda",
+    "symptoms": ["mal olor corporal"]
+  },
+  {
+    "patient_name": "Nerea Rivas",
+    "symptoms": ["hinchazón de piernas o tobillos"]
+  },
+  {
+    "patient_name": "Joaquín Guerrero",
+    "symptoms": ["sensibilidad a ciertos alimentos", "hinchazón después de comer"]
+  },
+  {
+    "patient_name": "Miriam Aguilera",
+    "symptoms": ["voz ronca", "carraspera constante", "dolor de garganta"]
+  },
+  {
+    "patient_name": "Ángel Carmona",
+    "symptoms": ["calambres en las piernas", "espasmos musculares nocturnos"]
+  },
+  {
+    "patient_name": "Eva Beltrán",
+    "symptoms": ["puntos blancos en las amígdalas", "fiebre alta", "dolor de garganta intenso"]
+  },
+  {
+    "patient_name": "Raúl Jurado",
+    "symptoms": ["dolor en el codo", "dolor al agarrar objetos"]
+  },
+  {
+    "patient_name": "Clara Montes",
+    "symptoms": ["secreción nasal acuosa", "ojos llorosos", "estornudos en cadena"]
+  },
+  {
+    "patient_name": "Alberto Bernal",
+    "symptoms": ["dolor abdominal crónico", "cambios en el hábito intestinal", "gases"]
+  },
+  {
+    "patient_name": "Marina Dueñas",
+    "symptoms": ["dolor de cabeza detrás de los ojos", "presión facial", "congestión nasal"]
+  },
+  {
+    "patient_name": "Roberto Polo",
+    "symptoms": ["cansancio extremo", "falta de energía", "somnolencia diurna"]
+  },
+  {
+    "patient_name": "Susana Villa",
+    "symptoms": ["pérdida del olfato", "pérdida del gusto"]
+  },
+  {
+    "patient_name": "Jaime Corona",
+    "symptoms": ["dolor en el pecho al toser o respirar profundo"]
+  },
+  {
+    "patient_name": "Yolanda Salas",
+    "symptoms": ["manchas blancas en la piel", "pérdida de pigmentación"]
+  },
+  {
+    "patient_name": "Tomás Prado",
+    "symptoms": ["necesidad de orinar por la noche", "nicturia"]
+  },
+  {
+    "patient_name": "Inés Macías",
+    "symptoms": ["sensación de hormigueo en manos o pies", "parestesia"]
+  },
+  {
+    "patient_name": "Julián Ávalos",
+    "symptoms": ["dolor en la cadera", "dificultad para caminar"]
+  },
+  {
+    "patient_name": "Elisa Cordero",
+    "symptoms": ["piel amarillenta", "ojos amarillentos", "fatiga"]
+  },
+  {
+    "patient_name": "Mario Galán",
+    "symptoms": ["sudores nocturnos", "pérdida de peso inexplicable"]
+  },
+  {
+    "patient_name": "Berta Otero",
+    "symptoms": ["aumento de la sed", "aumento de la micción", "pérdida de peso inexplicable"]
+  },
+  {
+    "patient_name": "Ignacio Barroso",
+    "symptoms": ["dolor al masticar", "chasquido en la mandíbula"]
+  },
+  {
+    "patient_name": "Amelia Segura",
+    "symptoms": ["aparición de venas varicosas", "piernas cansadas y pesadas"]
+  },
+  {
+    "patient_name": "Ramón Valero",
+    "symptoms": ["pelo encarnado", "bulto rojo e inflamado"]
+  },
+  {
+    "patient_name": "Lourdes Quintana",
+    "symptoms": ["sensación de nudo en la garganta"]
+  },
+  {
+    "patient_name": "Benjamín Lara",
+    "symptoms": ["mal olor de pies"]
+  },
+  {
+    "patient_name": "Gema Expósito",
+    "symptoms": ["desmayo", "pérdida de conciencia breve"]
+  },
+  {
+    "patient_name": "Fabián Collado",
+    "symptoms": ["dolor en el costado", "dolor que irradia a la ingle", "náuseas"]
+  },
+  {
+    "patient_name": "Adelaida Campos",
+    "symptoms": ["dificultad para concentrarse", "niebla mental", "fatiga"]
+  },
+  {
+    "patient_name": "Gerardo Montesinos",
+    "symptoms": ["escalofríos", "temblores sin fiebre"]
+  },
+  {
+    "patient_name": "Olga Paredes",
+    "symptoms": ["sensación de quemazón en la lengua"]
+  },
+  {
+    "patient_name": "Arturo Godoy",
+    "symptoms": ["párpado caído", "visión borrosa"]
+  },
+  {
+    "patient_name": "Consuelo Baeza",
+    "symptoms": ["dolor de huesos generalizado"]
+  },
+  {
+    "patient_name": "Eugenio Cuesta",
+    "symptoms": ["ampollas en los pies por fricción"]
+  },
+  {
+    "patient_name": "Manuela Pardo",
+    "symptoms": ["tos perruna", "ruido al inspirar", "dificultad para respirar"]
+  },
+  {
+    "patient_name": "Teodoro Villa",
+    "symptoms": ["dolor en el pecho que empeora al acostarse", "acidez estomacal"]
+  },
+  {
+    "patient_name": "Úrsula Zamora",
+    "symptoms": ["sensibilidad extrema al sonido", "hiperacusia", "dolor de oído"]
+  },
+  {
+    "patient_name": "Valentín Roca",
+    "symptoms": ["ver destellos de luz", "moscas volantes en la visión"]
+  },
+  {
+    "patient_name": "Ximena Salgado",
+    "symptoms": ["dolor testicular"]
+  },
+  {
+    "patient_name": "Zacarías Fuentes",
+    "symptoms": ["sangre en la orina", "hematuria"]
+  },
+  {
+    "patient_name": "Aurora Benítez",
+    "symptoms": ["sangre en las heces"]
+  },
+  {
+    "patient_name": "Basilio Corona",
+    "symptoms": ["fiebre", "dolor de cabeza", "rigidez en el cuello"]
+  },
+  {
+    "patient_name": "Celia Durán",
+    "symptoms": ["tos persistente", "pérdida de peso", "sudores nocturnos"]
+  },
+  {
+    "patient_name": "Damián Espada",
+    "symptoms": ["dolor abdominal intenso", "fiebre", "sensibilidad en el abdomen"]
+  },
+  {
+    "patient_name": "Florencia Lago",
+    "symptoms": ["confusión", "dificultad para hablar", "debilidad en un lado del cuerpo"]
+  },
+  {
+    "patient_name": "Gaspar Nieto",
+    "symptoms": ["dolor de garganta", "amígdalas hinchadas", "manchas blancas"]
+  },
+  {
+    "patient_name": "Helena Quesada",
+    "symptoms": ["dolor en el pecho", "falta de aliento", "dolor en el brazo izquierdo"]
+  },
+  {
+    "patient_name": "Ismael Roldán",
+    "symptoms": ["dolor de espalda", "debilidad en las piernas", "pérdida de control de la vejiga"]
+  },
+  {
+    "patient_name": "Jimena Tovar",
+    "symptoms": ["hinchazón en las articulaciones", "dolor", "enrojecimiento"]
+  }
+]
